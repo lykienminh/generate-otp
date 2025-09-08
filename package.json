@@ -1,0 +1,23 @@
+{
+  "name": "otp-auto-generator",
+  "version": "1.0.0",
+  "description": "Simple OTP generator",
+  "scripts": {
+    "start": "node totp-auto.js"
+  },
+  "keywords": [
+    "totp",
+    "2fa",
+    "otp",
+    "authenticator",
+    "javascript",
+    "nodejs"
+  ],
+  "author": "lykienminh",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "notp": "^2.0.3",
+    "thirty-two": "^0.0.2"
+  }
+}
